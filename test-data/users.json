@@ -1,0 +1,10 @@
+{
+  "qaLead": {
+    "email": "qa.lead@example.com",
+    "password": "Passw0rd!"
+  },
+  "invalidUser": {
+    "email": "unknown@example.com",
+    "password": "wrong-password"
+  }
+}
